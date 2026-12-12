@@ -22,7 +22,8 @@ public class Schlepper extends Fahrzeug implements Sensor {
     public void fahren() {
         super.fahren();
         this.tank -= 0.1;
-        this.anhaenger.fahren();
+        if (this.anhaenger != null)
+            this.anhaenger.fahren();
     }
 
     @Override
